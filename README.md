@@ -69,6 +69,8 @@ Both settings files are backed up before the change.
 - Settings → Claude connector → **Turn off and restore my settings** puts both files back exactly as they were.
 - Uninstalling (Windows Settings → Apps) does the same automatically, then removes the app's data from `%LOCALAPPDATA%\StatusIsland`.
 
+- [![Architecture diagram of hossain-13/status-island](https://gitdiagram.com/hossain-13/status-island/diagram.png)](https://gitdiagram.com/hossain-13/status-island?utm_source=readme&utm_medium=picture)
+
 ## Docs
 
 - Design: [`docs/superpowers/specs/2026-10-18-status-island-design.md`](docs/superpowers/specs/2026-10-18-status-island-design.md)
